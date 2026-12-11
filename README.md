@@ -1,6 +1,6 @@
 # tp07-hadoop-mapreduce
 Hadoop MapReduce Data Processing, Performance Optimization, and YARN Monitoring
- # TP07 - Hadoop MapReduce
+
 
 ## 1. Project Overview
 
